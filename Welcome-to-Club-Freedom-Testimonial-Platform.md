@@ -1,5 +1,3 @@
-# Welcome to Club Freedom Testimonial Platform
-
 A modern testimonial collection platform built for Club Freedom, allowing users to gather text, audio, or video stories with AI-powered assistance.
 
 ## Tech Stack
