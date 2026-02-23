@@ -1,5 +1,3 @@
-# Configuration
-
 ## Environment Variables
 
 Two sets of environment variables are required: one for the Convex backend and one for the TanStack frontend.
