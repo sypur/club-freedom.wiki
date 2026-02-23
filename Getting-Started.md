@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide walks through setting up the Club Freedom Testimonial Platform for local development.
 
 ## Prerequisites
