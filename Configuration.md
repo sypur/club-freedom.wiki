@@ -90,7 +90,7 @@ pnpx @better-auth/cli generate -y --output generatedSchema.ts
 
 Note: the betterAuth tables can be accessed under the betterAuth component in the convex dash board.
 
-![betterAuth](./images/betterAuth_component.png)
+<img width="312" height="312" alt="betterAuth_component" src="https://github.com/user-attachments/assets/d4eb1b25-c697-4ee8-851e-17e3a82ff6d2" />
 
 ## [Setting up Resend](#resend)
 
@@ -109,7 +109,7 @@ To access the admin create user page without being an admin, comment out the if 
 
 You must manually set the user's role in the betterAuth.users table.
 
-![admin](./images/better_auth_admin_set.png)
+<img width="1149" height="570" alt="better_auth_admin_set" src="https://github.com/user-attachments/assets/e7c35ae3-c1cc-4bd2-a7a2-7f7fddfbd2d5" />
 
 ## [Cloudflare Turnstile](#cloudflare-turnstile)
 
