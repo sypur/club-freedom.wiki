@@ -1,4 +1,4 @@
-## Auth Migration Instructions.
+### Basic Instructions
 
 1. Ensure @convex-dev/migrations is installed.
 2. Run the command to sync your desired Convex environment with the schema. For devs,
